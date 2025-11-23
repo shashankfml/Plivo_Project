@@ -1,0 +1,36 @@
+{
+  "utt_0201": [
+    {
+      "start": 12,
+      "end": 44,
+      "label": "EMAIL",
+      "pii": true
+    },
+    {
+      "start": 58,
+      "end": 68,
+      "label": "EMAIL",
+      "pii": true
+    }
+  ],
+  "utt_0202": [
+    {
+      "start": 13,
+      "end": 18,
+      "label": "CITY",
+      "pii": false
+    },
+    {
+      "start": 22,
+      "end": 24,
+      "label": "DATE",
+      "pii": true
+    },
+    {
+      "start": 25,
+      "end": 36,
+      "label": "DATE",
+      "pii": true
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+Per-entity metrics:
+CITY            P=0.857 R=0.923 F1=0.889
+CREDIT_CARD     P=0.952 R=1.000 F1=0.976
+DATE            P=1.000 R=1.000 F1=1.000
+EMAIL           P=1.000 R=1.000 F1=1.000
+LOCATION        P=1.000 R=1.000 F1=1.000
+PERSON_NAME     P=1.000 R=1.000 F1=1.000
+PHONE           P=0.975 R=0.975 F1=0.975
+
+Macro-F1: 0.977
+
+PII-only metrics: P=0.985 R=0.993 F1=0.989
+Non-PII metrics: P=0.900 R=0.947 F1=0.923
